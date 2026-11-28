@@ -1,0 +1,20 @@
+# Simulator outputs
+work/
+transcript
+vsim.wlf
+*.vcd
+*.vpd
+*.fsdb
+*.wlf
+*.log
+*.jou
+*.str
+*.pb
+*.cache/
+.Xil/
+xsim.dir/
+questa_work/
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
